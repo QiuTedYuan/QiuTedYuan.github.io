@@ -19,6 +19,7 @@ $(document).ready(function () {
                         <li class="inactive" id="resume"><a href="resume.html">Resume</a></li>
                         <li class="inactive" id="gallery"><a href="gallery.html">Gallery</a></li>
                         <li class="inactive" id="cpp"><a href="cpp.html">C++</a></li>
+                        <li class="inactive" id="cpp2"><a href="cpp2.html">++C</a></li>
                         <li class="inactive" id="blog"><a href="blog/index.html">B-side</a></li>
                     </ul>
                 </div>
@@ -39,6 +40,9 @@ $(document).ready(function () {
         case "cpp.html":
             document.getElementById("cpp").className = "active";
             break;
+        case "cpp2.html":
+            document.getElementById("cpp2").className = "active";
+            break;
     }
 
     // Load footer
@@ -52,7 +56,7 @@ $(document).ready(function () {
 			(yuanqiu＠seu.edu.cn)<br>
 			.replace("＠","@")
 			</h2>
-			<h5>20 Aug 2026</h5>
+			<h5>16 Dec 2026</h5>
 		 </div>
      `;
 });
